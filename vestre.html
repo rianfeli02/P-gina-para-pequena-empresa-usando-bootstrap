@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vestre Tecnologia - Soluções Digitais</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="vestre.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Vestre Tecnologia</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 mb-3">Transformação Digital</h1>
+            <p class="lead mb-4">Soluções tecnológicas que impulsionam seu negócio</p>
+            <a href="#servicos" class="btn btn-light btn-lg">Nossos Serviços</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Serviços</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <svg width="60" height="60" viewBox="0 0 60 60" class="text-primary">
+                                    <rect x="10" y="15" width="40" height="25" rx="3" fill="currentColor" opacity="0.2"/>
+                                    <rect x="15" y="20" width="30" height="3" fill="currentColor"/>
+                                    <rect x="15" y="26" width="20" height="3" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <h5 class="card-title">Desenvolvimento Web</h5>
+                            <p class="card-text">Sites e sistemas web modernos e responsivos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <svg width="60" height="60" viewBox="0 0 60 60" class="text-primary">
+                                    <circle cx="30" cy="30" r="20" fill="currentColor" opacity="0.2"/>
+                                    <path d="M25 20 L35 30 L25 40" stroke="currentColor" stroke-width="3" fill="none"/>
+                                </svg>
+                            </div>
+                            <h5 class="card-title">Aplicativos Mobile</h5>
+                            <p class="card-text">Apps iOS e Android de alta performance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <svg width="60" height="60" viewBox="0 0 60 60" class="text-primary">
+                                    <circle cx="30" cy="25" r="15" fill="currentColor" opacity="0.2"/>
+                                    <circle cx="30" cy="25" r="5" fill="currentColor"/>
+                                    <path d="M15 40 L20 35 M30 40 L30 30 M45 40 L40 35" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h5 class="card-title">Consultoria</h5>
+                            <p class="card-text">Estratégias digitais para seu negócio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="mb-4">Sobre a Vestre</h2>
+                    <p>Somos uma empresa de tecnologia especializada em transformação digital. Combinamos inovação, expertise técnica e foco no cliente para entregar soluções que realmente fazem a diferença.</p>
+                    <p>Nossa missão é democratizar o acesso à tecnologia de ponta, ajudando empresas de todos os portes a alcançarem seu potencial máximo no mundo digital.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop" class="img-fluid rounded" alt="Tecnologia">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Entre em Contato</h2>
+            <div class="row">
+                <div class="col-md-6 mx-auto">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="empresa" class="form-label">Empresa</label>
+                            <input type="text" class="form-control" id="empresa">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <h5 class="mb-3">Vestre Tecnologia</h5>
+            <p>&copy; 2024 Todos os direitos reservados.</p>
+            <p>contato@vestre.com.br | (11) 98765-4321</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
